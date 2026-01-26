@@ -57,9 +57,12 @@ export function ScholarshipCard({ scholarship }: ScholarshipCardProps) {
 
       <CardFooter>
         <Button asChild className="w-full">
-          <Link href={`/scholarship/${scholarship.id}`}>View Scholarship</Link>
+          <Link href={`/scholarship/${scholarship.id}`}>
+            View Scholarship
+          </Link>
         </Button>
       </CardFooter>
+      
     </Card>
   )
 }

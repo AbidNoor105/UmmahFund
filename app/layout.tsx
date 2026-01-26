@@ -8,7 +8,7 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Ummah Fund - Empowering Islamic Education Through Sadaqah",
+  title: "Ummah Fund",
   description:
     "Support Islamic education through sadaqah jariyah. Connect generous donors with students seeking knowledge and strengthen our community.",
   generator: "v0.app",
